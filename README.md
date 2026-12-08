@@ -382,3 +382,5 @@ MIT
 ## Property-based tests
 
 Run `pnpm exec vitest run test/state.property.test.ts` to check path containment, snapshot depth, regular-expression reuse, and move pairing with fast-check. Failing runs report a seed and shrink path for reproduction.
+
+Additional generated properties cover read completion permutations, captured wait boundaries, timer limits, move identity mismatches, and unreachable snapshot branches. They run as part of the normal test suite.
