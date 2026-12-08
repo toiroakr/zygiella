@@ -17,7 +17,7 @@ describe("watcher queue and boundary properties", () => {
         async (order) => {
           const reads = readsInFlight();
           const finish = new Map<number, () => void>();
-          for (const index of order) {
+          for (const index of [...order].sort((a, b) => a - b)) {
             const promise = new Promise<void>((done) => finish.set(index, done));
             reads.track(`directory-${index % 3}`, promise);
           }
@@ -36,7 +36,7 @@ describe("watcher queue and boundary properties", () => {
           expect(reads.all()).toBeUndefined();
         },
       ),
-      { numRuns: 100 },
+      { numRuns: 100, examples: [[[3, 0]], [[6, 3, 0]], [[1, 0, 2]], [[2, 1, 0]]] },
     );
   });
 
