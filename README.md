@@ -379,6 +379,6 @@ await watcher.close();
 
 MIT
 
-### Property-based tests
+## Property-based tests
 
 Run `pnpm exec vitest run test/state.property.test.ts` to check path containment, snapshot depth, regular-expression reuse, and move pairing with fast-check. Failing runs report a seed and shrink path for reproduction.
