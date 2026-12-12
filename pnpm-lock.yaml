@@ -203,7 +203,7 @@ snapshots:
 					"version": "4.11.0",
 				},
 				"knip": {
-					"specifier": "^6.51.1",
+					"specifier": "^6.52.0",
 					"version": "6.53.0",
 				},
 				"lefthook": {
