@@ -195,8 +195,8 @@ snapshots:
 					"version": "3.1.0",
 				},
 				"@types/node": {
-					"specifier": "^26.6.11",
-					"version": "26.6.11",
+					"specifier": "^26.6.12",
+					"version": "26.6.12",
 				},
 				"fast-check": {
 					"specifier": "^4.11.0",
@@ -1463,8 +1463,8 @@ snapshots:
 			"integrity": "sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==",
 		},
 
-		"@types/node@26.6.11": {
-			"integrity": "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==",
+		"@types/node@26.6.12": {
+			"integrity": "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==",
 			"dependencies": {
 				"undici-types": "8.9.0",
 			},
@@ -2629,7 +2629,7 @@ snapshots:
 			"peerDependencies": {
 				"@types/node": {
 					"specifier": "^20.19.0 || >=22.12.0",
-					"version": "26.6.11",
+					"version": "26.6.12",
 					"optional": true,
 				},
 				"@vitejs/devtools": {
@@ -2706,7 +2706,7 @@ snapshots:
 				},
 				"@types/node": {
 					"specifier": "^22.0.0 || >=24.0.0",
-					"version": "26.6.11",
+					"version": "26.6.12",
 					"optional": true,
 				},
 				"@vitest/browser-playwright": {
