@@ -137,7 +137,7 @@ jobs:
       # (renovate-controlled but still PR-supplied) checkout happens entirely
       # in the `detect` job above, which has no secrets. Keeping that split
       # means PR-supplied content is never on disk in a job that can see
-      # APP_ID/APP_PRIVATE_KEY while anything actually executes.
+      # APP_CLIENT_ID/APP_PRIVATE_KEY while anything actually executes.
       - name: Checkout PR head
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -155,7 +155,7 @@ jobs:
       - name: Commit changeset
         uses: suzuki-shunsuke/commit-action@5eaa5ecce3ffe93d09a85b946dc5136e3713b1b7 # v1.1.0
         with:
-          app_id: ${{ secrets.APP_ID }}
+          client_id: ${{ vars.APP_CLIENT_ID }}
           app_private_key: ${{ secrets.APP_PRIVATE_KEY }}
           commit_message: "chore: add changeset for renovate"
           files: |
