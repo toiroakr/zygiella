@@ -223,7 +223,7 @@ snapshots:
 					"version": "0.3.25",
 				},
 				"tsdown": {
-					"specifier": "^0.23.9",
+					"specifier": "^0.23.10",
 					"version": "0.23.10",
 				},
 				"typescript": {
