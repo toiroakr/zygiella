@@ -1,5 +1,5 @@
 import { join, relative, resolve, sep } from "node:path";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { describe, expect, it } from "vitest";
 import { matcher, within } from "../src/match.ts";
 import { trackMoves } from "../src/moves.ts";
